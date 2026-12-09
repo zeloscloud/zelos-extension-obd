@@ -10,7 +10,7 @@ dependencies = [
     "zelos-sdk>=0.0.15a1",
     "rich-click>=1.8.0",
     # Extra `diag`: the ISO-TP and DoIP transports.
-    "zelos-can[python-can,diag]>=0.0.14a4",
+    "zelos-can[python-can,diag]>=0.0.14a5",
     # NRC names in results.
     "udsoncan>=1.21.0",
 ]
