@@ -142,6 +142,7 @@ def test_every_action_once(car):
         "in_use_ratios": on,
         "auto_config": {},
         "list_interfaces": {},
+        "list_rp1210_adapters": {},
     }
     registered = set(
         actions.register_actions(type("Registry", (), {"register": lambda *a, **k: None})())
@@ -198,6 +199,7 @@ def test_action_flags():
         "stop_polling": (False, False),
         "auto_config": (True, True),
         "list_interfaces": (True, True),
+        "list_rp1210_adapters": (True, True),
     }
 
 

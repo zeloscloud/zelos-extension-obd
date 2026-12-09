@@ -10,7 +10,7 @@ Every action except `list_vehicles`, `get_status`, `stop_polling` and the settin
 - **Gated clear**: `clear_dtcs` clears only with `confirm`; without it, it lists what would be erased and sends no clear
 - **Both protocols**: J1979 and J1979-2, probed or configured; 11-bit and 29-bit; 500 and 250 kbit/s
 - **Polling**: PIDs read at a fixed period into the trace, plot-ready per ECU
-- **CAN adapters**: SocketCAN, SocketCAN over SSH, PCAN, Kvaser, Vector, slcan, any python-can interface
+- **CAN adapters**: SocketCAN, SocketCAN over SSH, PCAN, Kvaser, Vector, RP1210, slcan, gs_usb, GVRET, any python-can interface
 - **Demo vehicle**: three simulated ECUs to try every action without hardware
 
 ## Quick Start
@@ -30,7 +30,7 @@ All configuration is managed through the Zelos App settings interface.
 
 | Setting | Default | Description |
 |---|---|---|
-| **Interface** | | SocketCAN (Linux), SocketCAN over SSH, PCAN, Kvaser, Vector, slcan (serial), Other (python-can: gs_usb, ...), Demo, DoIP ([below](#doip)) |
+| **Interface** | | SocketCAN (Linux), SocketCAN over SSH, PCAN, Kvaser, Vector, RP1210, slcan (serial), gs_usb (USB), GVRET, Other (python-can), Demo, DoIP ([below](#doip)) |
 | **Name** | CAN channel, `demo` or `doip` | Name the actions take as `vehicle`, and the trace segment |
 | **Channel**, **Bitrate**, **Advanced Configuration (JSON)** | as the CAN extension | The adapter. Bitrate 500000 or 250000 where the extension sets it |
 | **Addressing** | `11-bit` | `11-bit` (0x7DF, answers on 0x7E8-0x7EF) or `29-bit` (0x18DB33F1, answers on 0x18DAF1xx). `detect` finds it |
