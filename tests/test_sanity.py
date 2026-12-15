@@ -143,6 +143,7 @@ def test_every_action_once(car):
         "auto_config": {},
         "list_interfaces": {},
         "list_rp1210_adapters": {},
+        "list_j2534_devices": {},
     }
     registered = set(
         actions.register_actions(type("Registry", (), {"register": lambda *a, **k: None})())
@@ -200,6 +201,7 @@ def test_action_flags():
         "auto_config": (True, True),
         "list_interfaces": (True, True),
         "list_rp1210_adapters": (True, True),
+        "list_j2534_devices": (True, True),
     }
 
 

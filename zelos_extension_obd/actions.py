@@ -362,6 +362,20 @@ def list_rp1210_adapters() -> dict[str, Any]:
     return {"status": "success", "choices": rp1210.adapter_choices()}
 
 
+@action(
+    "List J2534 Devices",
+    "Every installed J2534 driver, for the Device field: its registry name, beside its "
+    "vendor and description. Empty off Windows.",
+    standalone=True,
+    read_only=True,
+    hidden=True,
+)
+def list_j2534_devices() -> dict[str, Any]:
+    from zelos_can import j2534  # deferred: only this picker needs it
+
+    return {"status": "success", "choices": j2534.adapter_choices()}
+
+
 def register_actions(registry: ActionsRegistry) -> list[str]:
     """Register every @action function here under its name; `OBD/` comes from init."""
     module = sys.modules[__name__]
