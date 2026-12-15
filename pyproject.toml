@@ -1,6 +1,6 @@
 [project]
 name = "zelos-extension-obd"
-version = "0.1.1"
+version = "0.2.0"
 description = "OBD-II scan tool over CAN (ISO 15765-4) or DoIP: live PIDs, stored, pending and permanent DTCs, freeze frame, readiness monitors, VIN and a confirm-gated DTC clear. J1979 and J1979-2; demo vehicle included."
 authors = [{ name = "Zelos", email = "support@zeloscloud.io" }]
 readme = "README.md"
