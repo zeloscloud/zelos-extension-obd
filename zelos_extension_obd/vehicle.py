@@ -109,6 +109,8 @@ class Vehicle:
             _check_config_json(interface, link.get("config_json"))
             if interface in BITRATE_INTERFACES:
                 link.setdefault("bitrate", BITRATES[0])
+            if interface == Interface.ETAS:
+                link["fd_mode"] = False  # ETAS opens CAN FD unless told
             self.link = CanLink(link, name, advanced)
             self.link.extended = self.addressing == "29-bit"
         self.trace: Trace | None = None
